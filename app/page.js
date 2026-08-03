@@ -28,6 +28,31 @@ const clinicianTools = [
     ),
   },
   {
+    id: 'avs',
+    title: 'Adrenal Vein Sampling (AVS) Interpretation',
+    description: 'Interpret adrenal vein sampling results in seconds. Enter cortisol and aldosterone values to check cannulation success and calculate lateralization — with or without cosyntropin.',
+    features: ['Selectivity index calculation', 'Lateralization index (LI)', 'Cosyntropin & basal protocols', 'Cannulation success checks'],
+    href: 'https://avs-interpret.htntools.com',
+    color: '#B45309',
+    accent: '#FDF1E3',
+    gradient: 'linear-gradient(135deg, #78350F 0%, #B45309 45%, #D97706 100%)',
+    icon: (
+      <svg viewBox="0 0 120 80" fill="none" style={{ width: '100%', height: '100%' }}>
+        {/* Left adrenal column */}
+        <rect x="24" y="14" width="26" height="52" rx="6" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.25)" strokeWidth="1.5"/>
+        <rect x="28" y="44" width="18" height="18" rx="3" fill="rgba(255,255,255,0.3)"/>
+        <text x="37" y="77" textAnchor="middle" fill="rgba(255,255,255,0.45)" fontSize="9" fontFamily="sans-serif">L</text>
+        {/* Right adrenal column — dominant side */}
+        <rect x="70" y="14" width="26" height="52" rx="6" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.4)" strokeWidth="1.5"/>
+        <rect x="74" y="26" width="18" height="36" rx="3" fill="#FBBF24" opacity="0.85"/>
+        <text x="83" y="77" textAnchor="middle" fill="rgba(255,255,255,0.45)" fontSize="9" fontFamily="sans-serif">R</text>
+        {/* Lateralization ratio badge */}
+        <circle cx="60" cy="30" r="10" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.3)" strokeWidth="1"/>
+        <path d="M55 30 L59 34 L65 26" stroke="#FBBF24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
+      </svg>
+    ),
+  },
+  {
     id: 'smbp',
     title: 'Self-Measured Blood Pressure Calibration Tool',
     description: 'Calibrate home blood pressure monitors against office readings. Supports clinicians in interpreting self-measured blood pressure data with greater accuracy.',
